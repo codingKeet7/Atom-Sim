@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://n2rqugx70187"]
+
+[ext_resource type="Script" path="res://Main.gd" id="1_fwmx4"]
+[ext_resource type="PackedScene" uid="uid://dkxiifx23ayhk" path="res://Atom.tscn" id="3_ap1m4"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_fwmx4")
+
+[node name="Node2D" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="Atom" parent="." instance=ExtResource("3_ap1m4")]
+position = Vector2(600, 308)
